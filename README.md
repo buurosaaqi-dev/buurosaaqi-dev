@@ -74,6 +74,30 @@ Rather than just claiming security expertise on paper, my public code demonstrat
 
 ---
 
+### Contribution Dashboard
+
+<p align="center">
+  <a href="https://github.com/buurosaaqi-dev">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=buurosaaqi-dev&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/buurosaaqi-dev">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buurosaaqi-dev&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  </a>
+</p>
+
+#### Recent upstream contributions
+
+- [`bndr/pipreqs#563`](https://github.com/bndr/pipreqs/pull/563) — Modernized local package detection and non-UTF-8 handling; added regression coverage.
+- [`projectdiscovery/nuclei-templates#17896`](https://github.com/projectdiscovery/nuclei-templates/pull/17896) — Prevented intrusive PHP2Shell probes against patched PHP versions.
+- [`florimondmanca/djangorestframework-api-key#276`](https://github.com/florimondmanca/djangorestframework-api-key/pull/276) — Added per-request API-key validation caching with tests.
+- [`andreyfedoseev/django-static-precompiler#179`](https://github.com/andreyfedoseev/django-static-precompiler/pull/179) — Added TypeScript compiler support and test coverage.
+
+#### Current engineering goals
+
+`More upstream fixes` · `Reproducible security research` · `Regression tests first` · `Maintainer-quality documentation`
+
+---
+
 <p align="center">
   <sub>📍 Somaliland &nbsp;·&nbsp; Alias: <b>0xVektor</b> &nbsp;·&nbsp; <a href="https://github.com/buurosaaqi-dev">@buurosaaqi-dev</a></sub>
 </p>
