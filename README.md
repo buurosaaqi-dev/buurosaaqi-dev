@@ -32,7 +32,7 @@ I work on deep source-code auditing, reliability engineering, and web/API securi
 
 ### Merged Upstream Open-Source Contributions
 
-**26 merged pull requests** across 8 upstream projects. Highlights by project:
+**26 merged pull requests** across 7 upstream projects. Highlights by project:
 
 #### OpenCart — 12 merged PRs (security hardening, 4.1.x.x & 4.2.x.x)
 | Pull Requests | Impact & Summary |
@@ -122,14 +122,19 @@ I work on deep source-code auditing, reliability engineering, and web/API securi
 
 ---
 
-<p align="center">
-  <a href="https://github.com/buurosaaqi-dev">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=buurosaaqi-dev&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/buurosaaqi-dev">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buurosaaqi-dev&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-  </a>
-</p>
+### Contribution Stats
+
+<!-- STATS:START -->
+| Metric | Value |
+| --- | --- |
+| Merged upstream PRs | **26** |
+| Upstream projects contributed to | **7** (`Effect-TS/effect`, `FilipNone/cloudflare-ddns-webui`, `apache/struts`, `apache/wicket`, `icloud-photos-downloader/icloud_photos_downloader`, `opencart/opencart`, `projectdiscovery/nuclei-templates`) |
+| Upstream merge rate | **81%** |
+| Total PRs authored | **47** (32 merged · 8 open) |
+| Total stars earned | **2** |
+
+<sub>Auto-updated daily by GitHub Actions · Last updated: 17 December 2026</sub>
+<!-- STATS:END -->
 
 #### Engineering Standards
 
