@@ -129,11 +129,11 @@ I work on deep source-code auditing, reliability engineering, and web/API securi
 | --- | --- |
 | Merged upstream PRs | **27** |
 | Upstream projects contributed to | **8** (`Effect-TS/effect`, `FilipNone/cloudflare-ddns-webui`, `apache/struts`, `apache/wicket`, `biolend83/tubehaus`, `icloud-photos-downloader/icloud_photos_downloader`, `opencart/opencart`, `projectdiscovery/nuclei-templates`) |
-| Upstream merge rate | **82%** |
-| Total PRs authored | **53** (33 merged · 13 open) |
+| Upstream merge rate | **75%** |
+| Total PRs authored | **53** (33 merged · 10 open) |
 | Total stars earned | **2** |
 
-<sub>Auto-updated daily by GitHub Actions · Last updated: 30 December 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · Last updated: 31 December 2026</sub>
 <!-- STATS:END -->
 
 #### Engineering Standards
